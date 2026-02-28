@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Dive Projects | Mani Mohan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Mani<span>Mohan</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="https://github.com/ManiMohan786" target="_blank">GitHub</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container" data-aos="fade-down">
+            <h1>Engineering <span class="highlight">Deep Dives</span></h1>
+            <p>Exploring the architecture, metrics, and logic behind my core implementations.</p>
+        </div>
+    </section>
+
+    <section class="pro-project">
+        <div class="container project-flex">
+            <div class="project-visual" data-aos="fade-right">
+                <div class="image-wrapper glass-panel glow-blue">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop" alt="Neonatal Monitor Dashboard" class="project-img">
+                </div>
+            </div>
+            <div class="project-details" data-aos="fade-left">
+                <span class="tech-stack">Python • Streamlit • Scikit-Learn • Pandas</span>
+                <h2>Hybrid ML Neonatal Cardiac Monitor</h2>
+                <p class="project-context"><strong>The Challenge:</strong> Neonatal intensive care units require highly accurate, edge-deployable monitoring systems that reduce false negative cardiac arrest alerts.</p>
+                <p class="project-context"><strong>The Solution:</strong> Developed a hybrid machine learning architecture combining Random Forest algorithms with expert clinical rules. Built a real-time Streamlit dashboard to simulate ICU waveforms and track patient history logs.</p>
+                
+                <div class="metrics-grid">
+                    <div class="metric-box"><h3>96.8%</h3><p>Accuracy</p></div>
+                    <div class="metric-box"><h3>0.98</h3><p>AUC Score</p></div>
+                    <div class="metric-box"><h3>~500 KB</h3><p>Edge Deployment Size</p></div>
+                </div>
+
+                <div class="achievement-banner">
+                    🏆 <strong>Research Paper Accepted:</strong> Oral presentation slated for <strong>ICMSCI-2026</strong>.
+                </div>
+
+                <a href="https://github.com/ManiMohan786/neonatal-monitor" target="_blank" class="btn primary-btn">View Repository</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="pro-project bg-alternate">
+        <div class="container project-flex reverse-layout">
+            <div class="project-details" data-aos="fade-right">
+                <span class="tech-stack">Python • Explainable AI (XAI) • NLP</span>
+                <h2>Fake News Detection using XAI</h2>
+                <p class="project-context"><strong>The Challenge:</strong> Standard AI models act as "black boxes" when classifying news, creating a lack of trust in automated moderation systems.</p>
+                <p class="project-context"><strong>The Solution:</strong> Engineered a detection model utilizing Explainable AI methodologies. This system not only identifies fabricated news with high precision but also provides transparent, interpretable reasoning for its specific classifications.</p>
+                
+                <ul class="feature-list">
+                    <li>✔️ White-box model approach for transparency</li>
+                    <li>✔️ Natural Language Processing feature extraction</li>
+                    <li>✔️ Interpretable logic outputs for end-users</li>
+                </ul>
+
+                <a href="https://github.com/ManiMohan786/fake-news-xai" target="_blank" class="btn primary-btn">View Repository</a>
+            </div>
+            <div class="project-visual" data-aos="fade-left">
+                <div class="image-wrapper glass-panel glow-blue">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800&auto=format&fit=crop" alt="Data Analytics" class="project-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pro-project">
+        <div class="container project-flex">
+            <div class="project-visual" data-aos="fade-right">
+                <div class="image-wrapper glass-panel glow-blue">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="E-commerce Code" class="project-img">
+                </div>
+            </div>
+            <div class="project-details" data-aos="fade-left">
+                <span class="tech-stack">PHP • HTML/CSS • MySQL • SMTP</span>
+                <h2>Trader Shop Business Website</h2>
+                <p class="project-context"><strong>The Challenge:</strong> Building a scalable, secure, and user-friendly full-stack e-commerce platform from scratch using modular architecture.</p>
+                <p class="project-context"><strong>The Solution:</strong> Implemented a PHP-based backend utilizing MVC principles to enhance maintainability. Integrated SMTP email modules for automated order notifications and secured the platform with strict form input validation.</p>
+                
+                <ul class="feature-list">
+                    <li>✔️ Custom shopping cart & order summary modules</li>
+                    <li>✔️ Secure user authentication protocols</li>
+                    <li>✔️ Fully responsive frontend UI/UX design</li>
+                </ul>
+
+                <a href="https://github.com/ManiMohan786/trader-shop" target="_blank" class="btn primary-btn">View Repository</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="pro-project bg-alternate" style="padding-bottom: 100px;">
+        <div class="container project-flex reverse-layout">
+            <div class="project-details" data-aos="fade-right">
+                <span class="tech-stack">Python • OpenCV • Haar Cascade</span>
+                <h2>AI Face Detection System</h2>
+                <p class="project-context"><strong>The Challenge:</strong> Developing a robust biometric authentication and video surveillance baseline that operates reliably across varying environmental conditions.</p>
+                <p class="project-context"><strong>The Solution:</strong> Built a real-time face detection application parsing live webcam input through the OpenCV library. Integrated Haar Cascade Classifiers to significantly boost detection accuracy across multiple lighting conditions.</p>
+                
+                <a href="https://github.com/ManiMohan786/face-detection" target="_blank" class="btn primary-btn">View Repository</a>
+            </div>
+            <div class="project-visual" data-aos="fade-left">
+                <div class="image-wrapper glass-panel glow-blue">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop" alt="AI Matrix" class="project-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 150, duration: 800 });
+    </script>
+</body>
+</html>
